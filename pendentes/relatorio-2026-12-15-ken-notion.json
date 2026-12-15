@@ -1,0 +1,651 @@
+{
+  "schema": "combotrialz/report@1",
+  "checkedAt": "2026-12-15T14:38:36-03:00",
+  "backfillCharacters": [],
+  "patch": {
+    "changed": false,
+    "version": null,
+    "date": null,
+    "url": null,
+    "summary": null,
+    "affectedCharacters": []
+  },
+  "proposals": [
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP > KK > 623HP",
+        "title": "Dano",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "max_dano"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Dano\". Notação original: 2LP > MP.HP > KK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "214KK > MP.HP > KK > 623HP",
+        "title": "Dano",
+        "category": "confirm_medio",
+        "position": "qualquer",
+        "situations": [
+          "max_dano"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Dano\". Notação original: 214KK > MP.HP > KK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.DR > 2LP > MP.HP > KK > 623HP",
+        "title": "Dano",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "max_dano"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Dano\". Notação original: 2LP > MP.DR > 2LP > MP.HP > KK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2MK.236PP.SA2",
+        "title": "Dano",
+        "category": "confirm_medio",
+        "position": "qualquer",
+        "situations": [
+          "max_dano"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": 2,
+        "supers": [
+          "SA2"
+        ],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Dano\". Notação original: 2MK.236PP.Level2",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "HP.236KK > HK > HK.SA2",
+        "title": "Dano",
+        "category": "confirm_medio",
+        "position": "qualquer",
+        "situations": [
+          "max_dano"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": 2,
+        "supers": [
+          "SA2"
+        ],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Dano\". Notação original: HP.236KK > HK > HK.Level2",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "KK > 6MK.SA3",
+        "title": "Dano",
+        "category": "confirm_medio",
+        "position": "qualquer",
+        "situations": [
+          "max_dano"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": 3,
+        "supers": [
+          "SA3"
+        ],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Dano\". Notação original: KK > 6MK.Level3",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "(c) 2MP > MP.HP > KK > 623HP",
+        "title": "Frame trap",
+        "category": "counter_hit",
+        "position": "qualquer",
+        "situations": [],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Frame trap\". Notação original: (c) 2MP > MP.HP > KK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "(c) KK > 6MK > 2LP > MP.HP > KK > 623HP",
+        "title": "Frame trap",
+        "category": "counter_hit",
+        "position": "qualquer",
+        "situations": [],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Frame trap\". Notação original: (c) KK > 6MK > 2LP > MP.HP > KK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "(c) MP > 2MP.DR > 2LP > MP.HP > KK > 623HP",
+        "title": "Frame trap",
+        "category": "counter_hit",
+        "position": "qualquer",
+        "situations": [],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Frame trap\". Notação original: (c) MP > 2MP.DR > 2LP > MP.HP > KK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP > KK 623K > 9",
+        "title": "Safe jump",
+        "category": "confirm_leve",
+        "position": "meio",
+        "situations": [
+          "oki_forte"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Safe jump\". Notação original: 2LP > MP.HP > KK 623K > 9 {mid}",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP.236MK > 9",
+        "title": "Safe jump",
+        "category": "confirm_leve",
+        "position": "canto",
+        "situations": [
+          "oki_forte"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Safe jump\". Notação original: 2LP > MP.HP.236MK > 9 {corner}",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2MK.214HK",
+        "title": "Corner carry",
+        "category": "confirm_medio",
+        "position": "qualquer",
+        "situations": [
+          "leva_ao_canto"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Corner carry\". Notação original: 2MK.214HK {bufering} (anotação: bufering)",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LK > 2LP > LP.214KK",
+        "title": "Corner carry",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "leva_ao_canto"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Corner carry\". Notação original: 2LK > 2LP > LP.214KK",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP > KK > 214HK",
+        "title": "Corner carry",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "leva_ao_canto"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Corner carry\". Notação original: 2LP > MP.HP > KK > 214HK",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LK > 2LP.214LK > 623LP",
+        "title": "Oki",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "oki_forte"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Oki\". Notação original: 2LK > 2LP.214LK > 623LP {low} (anotação: low)",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP.236KK > 6HK > 623HP",
+        "title": "Corner / Mid / To corner",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "leva_ao_canto"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Corner / Mid / To corner\". Notação original: 2LP > MP.HP.236KK > 6HK > 623HP {ultrapassado mas funciona} (anotação: ultrapassado mas funciona)",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP > KK > 623HK > 623HP",
+        "title": "Side switch",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "troca_de_lado"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": null,
+        "supers": [],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Side switch\". Notação original: 2LP > MP.HP > KK > 623HK > 623HP",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.SA1",
+        "title": "Side switch",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "troca_de_lado"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": 1,
+        "supers": [
+          "SA1"
+        ],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Side switch\". Notação original: 2LP > MP.Level1",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    },
+    {
+      "type": "new_combo",
+      "combo": {
+        "characterId": "ken",
+        "controls": "classic",
+        "notation": "2LP > MP.HP > KK > 623K.SA3",
+        "title": "Side switch",
+        "category": "confirm_leve",
+        "position": "qualquer",
+        "situations": [
+          "troca_de_lado"
+        ],
+        "optimalWhen": "",
+        "damage": null,
+        "drive": null,
+        "superBars": 3,
+        "supers": [
+          "SA3"
+        ],
+        "ca": false,
+        "extra": null,
+        "difficulty": null,
+        "endsWith": null
+      },
+      "targetComboId": null,
+      "notes": "Das anotações do Marcos no Notion, seção \"Side switch\". Notação original: 2LP > MP.HP > KK > 623K.Level 3",
+      "sources": [
+        {
+          "url": "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8",
+          "title": "Anotações do Marcos no Notion: Street Fighter (Ken)",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "confidence": "baixa"
+    }
+  ],
+  "news": [],
+  "sourcesChecked": [
+    "https://app.notion.com/p/3a641dc061ed80aa8baefcac37cd43f8"
+  ],
+  "noNewsReason": "Envio manual dos combos do Ken das anotações do Marcos no Notion."
+}
